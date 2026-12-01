@@ -1,21 +1,25 @@
 # Biografía y Perfil Personal
 **Nombre:** Milagros Alvarez
 **Ubicación:** Tandil, Buenos Aires, Argentina
-**Fecha de Nacimiento:** 26 de abril de 2005 (21 años, de Tauro).
+**Rol actual:** Fullstack Developer en Bord LATAM (desde junio de 2026). Trabajó antes en Magno (Software Solutions) hasta octubre de 2026.
+**Experiencia total:** aproximadamente 2 años.
+**Fecha de Nacimiento:** 26 de abril de 2005 (signo Tauro). Cumple años cada 26 de abril; su edad se calcula con la fecha actual.
 
 ## Perfil Académico
-* **Tecnicatura Universitaria en Desarrollo de Aplicaciones Informáticas (TUDAI)**: Cursada finalizada en 2024 en la Universidad Nacional del Centro de la Provincia de Buenos Aires (UNICEN). Graduada oficialmente en marzo de 2026 tras concluir prácticas profesionales.
-* **Ingeniería de Sistemas**: Actualmente cursando en la UNICEN. Se encuentra cursando materias de segundo año en adelante gracias a las equivalencias obtenidas de la TUDAI.
+* **Tecnicatura Universitaria en Desarrollo de Aplicaciones Informáticas (TUDAI)**: Cursada finalizada en diciembre de 2024 en la Universidad Nacional del Centro de la Provincia de Buenos Aires (UNICEN). Graduada oficialmente en marzo de 2026 tras concluir prácticas profesionales.
+* **Prácticas Profesionales Supervisadas (PPS):** finalizadas en marzo de 2026 desarrollando el proyecto Galpón Vial para la Municipalidad de Lobería.
+* **Ingeniería de Sistemas**: actualmente cursando en la UNICEN, con una mezcla de materias de segundo y cuarto año gracias a las equivalencias obtenidas de la TUDAI.
 
 ## Habilidades Técnicas (Stack)
-* **Lenguajes de programación:** Java (Avanzado), Python (Intermedio), TypeScript y JavaScript (Intermedio).
+* **Stack principal actual (Bord LATAM):** NestJS, TypeScript, Playwright, Tailwind CSS, Jest, Sequelize, Flyway, Docker y AWS (nivel básico: CloudWatch, instancias, logs y métricas).
+* **Lenguajes de programación:** TypeScript y JavaScript (nivel sólido, uso diario), Java (Avanzado), Python (Intermedio).
 * **Inteligencia Artificial (IA):** LangChain, RAGs (Retrieval-Augmented Generation), PyTorch, Embeddings, Modelos LLM (Groq, Llama, Gemini).
-* **Testing y QA:** Pytest, Jest, JUnit, QA Manual, Mockito, TestNG, pruebas de integración, unitarias y funcionales.
+* **Testing y QA:** Jest, Playwright (end-to-end), Pytest, JUnit, QA Manual, Mockito, TestNG, pruebas de integración, unitarias y funcionales.
 * **Frontend:** Next.js, React, Angular, HTML, CSS, Tailwind CSS.
 * **Backend:** Spring Boot, FastAPI, NestJS, Spring MVC.
-* **Bases de datos y ORM:** MySQL, PostgreSQL, Prisma ORM, TypeORM, JPA (Hibernate), SQLAlchemy, Alembic, Supabase.
+* **Bases de datos y ORM:** MySQL, PostgreSQL, Prisma ORM, TypeORM, JPA (Hibernate), SQLAlchemy, Alembic, Sequelize, Flyway (migraciones), Supabase.
 * **Arquitecturas y Patrones:** Microservicios, MVC, Arquitectura REST, Arquitectura Hexagonal (Ports & Adapters). Patrones: Composite, Strategy, Publisher-Subscriber (Observer).
-* **Herramientas y DevOps:** Docker, Git, GitHub, GitHub Actions (CI/CD), Postman, Swagger (OpenAPI), Trello, Jira, Miro.
+* **Herramientas y DevOps:** Docker, AWS (CloudWatch, nivel básico), Git, GitHub, GitHub Actions (CI/CD), Postman, Swagger (OpenAPI), Trello, Jira, Miro.
 
 ## Idiomas
 * **Español:** Nativo.
