@@ -196,9 +196,13 @@ export const portfolioData = {
     articles: {
       title: "Artículos",
       subtitle: "Lo que aprendo en el día a día, escrito para compartirlo.",
-      readMore: "Leer artículo",
+      readHere: "Leer aquí",
+      viewOnLinkedIn: "Ver en LinkedIn",
+      readingTime: "min de lectura",
       items: [
         {
+          slug: "guia-observabilidad-nestjs-docker-cloudwatch",
+          cover: "/articles/observabilidad-portada.jpg",
           title: "Guía de Observabilidad y Diagnóstico de Errores con NestJS, Docker y AWS CloudWatch",
           platform: "LinkedIn",
           date: "Octubre 2026",
@@ -251,20 +255,48 @@ export const portfolioData = {
     },
     ai: {
       title: "Consultora de Perfil (AI)",
-      description: "¿Tenés dudas sobre mi experiencia o stack técnico? Mi asistente entrenado puede responderte en tiempo real.",
-      placeholder: "Ej: ¿Qué experiencia tiene Milagros con arquitecturas hexagonales?",
-      button: "Consultar IA",
-      responsePlaceholder: "La respuesta aparecerá aquí...",
+      description: "¿Tenés dudas sobre mi experiencia o stack técnico? Mi asistente puede responderte en tiempo real, desde cualquier parte de la página.",
+      button: "Abrir asistente",
       suggestionsLabel: "Probá preguntando:",
       suggestions: [
         "¿Qué hace Milagros en Bord?",
         "¿Cuál es su stack principal?",
         "¿Qué experiencia tiene con testing?",
         "¿Qué proyectos destacados tiene?"
-      ],
-      thinking: "Pensando...",
+      ]
+    },
+    copilot: {
+      title: "Asistente de Milagros",
+      subtitle: "Respuestas en tiempo real sobre su perfil",
+      openLabel: "Abrir asistente",
+      closeLabel: "Cerrar",
+      clearLabel: "Nueva conversación",
+      sendLabel: "Enviar",
+      stopLabel: "Detener",
+      placeholder: "Preguntá sobre su perfil…",
+      emptyTitle: "¿En qué te puedo ayudar?",
+      emptyHint: "Respondo con información real del perfil de Milagros.",
+      suggestionsLabel: "Preguntas sugeridas",
+      quickLabel: "Accesos rápidos",
+      thinking: "Pensando…",
+      copied: "¡Email copiado!",
+      disclaimer: "Respuestas generadas por IA, pueden contener errores.",
+      genericError: "Lo siento, hubo un problema al procesar la respuesta.",
       connectionError: "Error de conexión. Intentalo de nuevo.",
-      genericError: "Lo siento, hubo un problema al procesar la respuesta."
+      actions: {
+        goto_about: "Sobre mí",
+        goto_experience: "Ver experiencia",
+        goto_skills: "Ver stack",
+        goto_projects: "Ver proyectos",
+        goto_articles: "Ver artículos",
+        goto_education: "Ver formación",
+        goto_contact: "Ir a contacto",
+        copy_email: "Copiar email",
+        open_linkedin: "Abrir LinkedIn",
+        open_github: "Abrir GitHub",
+        download_cv: "Descargar CV",
+        open_article: "Leer el artículo"
+      }
     },
     contact: {
       title: "Construyamos algo escalable",
@@ -470,9 +502,13 @@ export const portfolioData = {
     articles: {
       title: "Articles",
       subtitle: "What I learn day to day, written to be shared.",
-      readMore: "Read article",
+      readHere: "Read here",
+      viewOnLinkedIn: "View on LinkedIn",
+      readingTime: "min read",
       items: [
         {
+          slug: "guia-observabilidad-nestjs-docker-cloudwatch",
+          cover: "/articles/observabilidad-portada.jpg",
           title: "Observability and Error Diagnosis Guide with NestJS, Docker and AWS CloudWatch",
           platform: "LinkedIn",
           date: "October 2026",
@@ -525,20 +561,48 @@ export const portfolioData = {
     },
     ai: {
       title: "Profile Consultant (AI)",
-      description: "Have questions about my experience? My AI assistant can answer you in real-time.",
-      placeholder: "e.g., What is Milagros' experience with backend architectures?",
-      button: "Consult AI",
-      responsePlaceholder: "The response will appear here...",
+      description: "Have questions about my experience or tech stack? My assistant can answer you in real time, from anywhere on the page.",
+      button: "Open assistant",
       suggestionsLabel: "Try asking:",
       suggestions: [
         "What does Milagros do at Bord?",
         "What is her main tech stack?",
         "What is her testing experience?",
         "What are her featured projects?"
-      ],
-      thinking: "Thinking...",
+      ]
+    },
+    copilot: {
+      title: "Milagros' assistant",
+      subtitle: "Real-time answers about her profile",
+      openLabel: "Open assistant",
+      closeLabel: "Close",
+      clearLabel: "New conversation",
+      sendLabel: "Send",
+      stopLabel: "Stop",
+      placeholder: "Ask about her profile…",
+      emptyTitle: "How can I help you?",
+      emptyHint: "I answer using real information from Milagros' profile.",
+      suggestionsLabel: "Suggested questions",
+      quickLabel: "Quick links",
+      thinking: "Thinking…",
+      copied: "Email copied!",
+      disclaimer: "AI-generated answers, they may contain errors.",
+      genericError: "Sorry, there was a problem processing the response.",
       connectionError: "Connection error. Please try again.",
-      genericError: "Sorry, there was a problem processing the response."
+      actions: {
+        goto_about: "About me",
+        goto_experience: "View experience",
+        goto_skills: "View stack",
+        goto_projects: "View projects",
+        goto_articles: "View articles",
+        goto_education: "View education",
+        goto_contact: "Go to contact",
+        copy_email: "Copy email",
+        open_linkedin: "Open LinkedIn",
+        open_github: "Open GitHub",
+        download_cv: "Download CV",
+        open_article: "Read the article"
+      }
     },
     contact: {
       title: "Let's Build Something Scalable",

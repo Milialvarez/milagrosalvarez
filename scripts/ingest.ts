@@ -15,6 +15,8 @@ import { GoogleGenerativeAIEmbeddings } from "@langchain/google-genai";
 import { Index } from "@upstash/vector";
 import { getChatConfig } from "../lib/chat/config";
 import { EMBEDDING_MODEL, truncateEmbedding } from "../lib/chat/embeddings";
+import { listArticles, getArticle } from "../lib/articles";
+import { formatArticleDate } from "../lib/articles-utils";
 
 dotenv.config({ path: ".env.local" });
 
@@ -34,6 +36,22 @@ function loadKnowledge(): Document[] {
     );
 }
 
+/** Los artículos de `content/articles` también alimentan al asistente (una única fuente de verdad). */
+function loadArticles(): Document[] {
+  return listArticles().flatMap(({ slug }) => {
+    const article = getArticle(slug);
+    if (!article) return [];
+
+    const header = [
+      `# Artículo de Milagros Alvarez: ${article.title}`,
+      `Publicado el ${formatArticleDate(article.date)} en ${article.platform}. Se puede leer completo en el portfolio (/articulos/${article.slug}) y tiene ${article.readingMinutes} minutos de lectura.`,
+      `Temas: ${article.tags.join(", ")}.`,
+    ].join("\n");
+
+    return [new Document({ pageContent: `${header}\n\n${article.body}`, metadata: { source: `articulo-${slug}.md` } })];
+  });
+}
+
 async function main(): Promise<void> {
   const config = getChatConfig();
   const index = new Index({ url: config.upstashUrl, token: config.upstashToken });
@@ -43,7 +61,7 @@ async function main(): Promise<void> {
   });
 
   console.log("1. Leyendo archivos de conocimiento...");
-  const documents = loadKnowledge();
+  const documents = [...loadKnowledge(), ...loadArticles()];
 
   console.log("2. Fragmentando documentos...");
   const splitter = RecursiveCharacterTextSplitter.fromLanguage("markdown", {
